@@ -1,0 +1,26 @@
+module FurinasFantasia
+singleton FurinaTheme 1.0 themes/FurinaTheme.qml
+singleton SystemStats 1.0 services/SystemStats.qml
+singleton ProcReader 1.0 services/ProcReader.qml
+singleton Audio 1.0 services/Audio.qml
+singleton Media 1.0 services/Media.qml
+singleton Network 1.0 services/Network.qml
+Panel 1.0 panels/Panel.qml
+Dashboard 1.0 panels/Dashboard.qml
+Launcher 1.0 panels/Launcher.qml
+QuickSettings 1.0 panels/QuickSettings.qml
+NotificationPopups 1.0 panels/NotificationPopups.qml
+PowerMenu 1.0 panels/PowerMenu.qml
+Clock 1.0 widgets/Clock.qml
+Calendar 1.0 widgets/Calendar.qml
+Weather 1.0 widgets/Weather.qml
+SystemMonitor 1.0 widgets/SystemMonitor.qml
+MusicPlayer 1.0 widgets/MusicPlayer.qml
+WorkspaceWidget 1.0 widgets/WorkspaceWidget.qml
+ChibiFurina 1.0 widgets/ChibiFurina.qml
+MetricChip 1.0 components/MetricChip.qml
+GlassCard 1.0 components/GlassCard.qml
+RoundButton 1.0 components/RoundButton.qml
+FurinaSlider 1.0 components/FurinaSlider.qml
+ToggleSwitch 1.0 components/ToggleSwitch.qml
+SectionLabel 1.0 components/SectionLabel.qml
