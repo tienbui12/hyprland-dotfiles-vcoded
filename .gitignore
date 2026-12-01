@@ -1,0 +1,12 @@
+# Build / preview artifacts
+*.ppm
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+dist/
+build/
+.venv/
+# Local secrets / machine-specific
+*.local
+.env
